@@ -1,6 +1,5 @@
 version: '3.8'
 
-
 services:
   practicum-producer:
     build: .
@@ -11,7 +10,6 @@ services:
       KAFKA_PASSWORD: ${KAFKA_PASSWORD}
       KAFKA_TOPIC_PRODUCER: ${KAFKA_TOPIC_PRODUCER}
       KAFKA_TOPIC_CONSUMER: ${KAFKA_TOPIC_CONSUMER}
-      KAFKA_SSL_CA_LOCATION: ${KAFKA_SSL_CA_LOCATION}
       KAFKA_SCHEMA_REGISTRY_URL: ${KAFKA_SCHEMA_REGISTRY_URL}
 
   practicum-consumer:
@@ -23,7 +21,6 @@ services:
       KAFKA_PASSWORD: ${KAFKA_PASSWORD}
       KAFKA_TOPIC_PRODUCER: ${KAFKA_TOPIC_PRODUCER}
       KAFKA_TOPIC_CONSUMER: ${KAFKA_TOPIC_CONSUMER}
-      KAFKA_SSL_CA_LOCATION: ${KAFKA_SSL_CA_LOCATION}
       KAFKA_SCHEMA_REGISTRY_URL: ${KAFKA_SCHEMA_REGISTRY_URL}
 
   nifi:
@@ -34,8 +31,8 @@ services:
       - "8080:8080"
     environment:
       NIFI_WEB_HTTP_PORT: 8080
-    volumes:
-      - ./nifi_data:/opt/nifi/nifi-current/data
+    # volumes:
+    #   - ./nifi_data:/opt/nifi/nifi-current/data
   #  networks:
   #    - confluent
 
