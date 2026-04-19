@@ -2,6 +2,30 @@ version: '3.8'
 
 
 services:
+  practicum-producer:
+    build: .
+    command: ["--mode", "producer"]
+    environment:
+      KAFKA_BOOTSTRAP_SERVERS: ${KAFKA_BOOTSTRAP_SERVERS}
+      KAFKA_USERNAME: ${KAFKA_USERNAME}
+      KAFKA_PASSWORD: ${KAFKA_PASSWORD}
+      KAFKA_TOPIC_PRODUCER: ${KAFKA_TOPIC_PRODUCER}
+      KAFKA_TOPIC_CONSUMER: ${KAFKA_TOPIC_CONSUMER}
+      KAFKA_SSL_CA_LOCATION: ${KAFKA_SSL_CA_LOCATION}
+      KAFKA_SCHEMA_REGISTRY_URL: ${KAFKA_SCHEMA_REGISTRY_URL}
+
+  practicum-consumer:
+    build: .
+    command: ["--mode", "consumer"]
+    environment:
+      KAFKA_BOOTSTRAP_SERVERS: ${KAFKA_BOOTSTRAP_SERVERS}
+      KAFKA_USERNAME: ${KAFKA_USERNAME}
+      KAFKA_PASSWORD: ${KAFKA_PASSWORD}
+      KAFKA_TOPIC_PRODUCER: ${KAFKA_TOPIC_PRODUCER}
+      KAFKA_TOPIC_CONSUMER: ${KAFKA_TOPIC_CONSUMER}
+      KAFKA_SSL_CA_LOCATION: ${KAFKA_SSL_CA_LOCATION}
+      KAFKA_SCHEMA_REGISTRY_URL: ${KAFKA_SCHEMA_REGISTRY_URL}
+
   nifi:
     image: apache/nifi:1.21.0
     container_name: nifi
