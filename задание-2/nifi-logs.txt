@@ -1,0 +1,261 @@
+2026-04-19 23:38:26,446 INFO [Timer-Driven Process Thread-3] o.a.k.c.t.i.KafkaMetricsCollector initializing Kafka metrics collector
+2026-04-19 23:38:26,466 INFO [Timer-Driven Process Thread-3] o.a.k.c.s.authenticator.AbstractLogin Successfully logged in.
+2026-04-19 23:38:26,478 INFO [Timer-Driven Process Thread-3] o.a.kafka.common.utils.AppInfoParser Kafka version: 4.2.0
+2026-04-19 23:38:26,479 INFO [Timer-Driven Process Thread-3] o.a.kafka.common.utils.AppInfoParser Kafka commitId: a18251bae0b825c6
+2026-04-19 23:38:26,479 INFO [Timer-Driven Process Thread-3] o.a.kafka.common.utils.AppInfoParser Kafka startTimeMs: 1776641906478
+2026-04-19 23:38:26,479 INFO [Timer-Driven Process Thread-3] o.a.k.c.c.internals.ClassicKafkaConsumer [Consumer clientId=consumer-nifi-test-5, groupId=nifi-test] Subscribed to topic(s): input
+2026-04-19 23:38:26,590 INFO [Timer-Driven Process Thread-3] org.apache.kafka.clients.Metadata [Consumer clientId=consumer-nifi-test-5, groupId=nifi-test] Cluster ID: DFbj1-D6RZGfNl1X_MLizA
+2026-04-19 23:38:26,590 INFO [Timer-Driven Process Thread-3] o.a.k.c.c.internals.ConsumerCoordinator [Consumer clientId=consumer-nifi-test-5, groupId=nifi-test] Discovered group coordinator rc1d-cp9025vnju8cno3k.mdb.yandexcloud.net:9091 (id: 2147483644 rack: null isFenced: false)
+2026-04-19 23:38:26,592 INFO [Timer-Driven Process Thread-3] o.a.k.c.c.internals.ConsumerCoordinator [Consumer clientId=consumer-nifi-test-5, groupId=nifi-test] (Re-)joining group
+2026-04-19 23:38:26,685 INFO [Timer-Driven Process Thread-3] o.a.k.c.c.internals.ConsumerCoordinator [Consumer clientId=consumer-nifi-test-5, groupId=nifi-test] Request joining group due to: need to re-join with the given member-id: consumer-nifi-test-5-c069c8db-a626-4688-8629-64c5dc232e87
+2026-04-19 23:38:26,686 INFO [Timer-Driven Process Thread-3] o.a.k.c.c.internals.ConsumerCoordinator [Consumer clientId=consumer-nifi-test-5, groupId=nifi-test] (Re-)joining group
+2026-04-19 23:38:26,721 INFO [Flow Service Tasks Thread-1] o.a.nifi.controller.StandardFlowService Saved flow controller org.apache.nifi.controller.FlowController@540ed68a // Another save pending = false
+2026-04-19 23:38:27,699 INFO [Timer-Driven Process Thread-3] o.a.k.c.c.internals.ConsumerCoordinator [Consumer clientId=consumer-nifi-test-5, groupId=nifi-test] Successfully joined group with generation Generation{generationId=13, memberId='consumer-nifi-test-5-c069c8db-a626-4688-8629-64c5dc232e87', protocol='range'}
+2026-04-19 23:38:27,703 INFO [Timer-Driven Process Thread-3] o.a.k.c.c.internals.ConsumerCoordinator [Consumer clientId=consumer-nifi-test-5, groupId=nifi-test] Finished assignment for group at generation 13: {consumer-nifi-test-5-c069c8db-a626-4688-8629-64c5dc232e87=Assignment(partitions=[input-0, input-1, input-2])}
+2026-04-19 23:38:27,732 INFO [Timer-Driven Process Thread-3] o.a.k.c.c.internals.ConsumerCoordinator [Consumer clientId=consumer-nifi-test-5, groupId=nifi-test] Successfully synced group in generation Generation{generationId=13, memberId='consumer-nifi-test-5-c069c8db-a626-4688-8629-64c5dc232e87', protocol='range'}
+2026-04-19 23:38:27,734 INFO [Timer-Driven Process Thread-3] o.a.k.c.c.internals.ConsumerCoordinator [Consumer clientId=consumer-nifi-test-5, groupId=nifi-test] Notifying assignor about the new Assignment(partitions=[input-0, input-1, input-2])
+2026-04-19 23:38:27,734 INFO [Timer-Driven Process Thread-3] o.a.k.c.c.i.ConsumerRebalanceListenerInvoker [Consumer clientId=consumer-nifi-test-5, groupId=nifi-test] Adding newly assigned partitions: [input-0, input-1, input-2]
+2026-04-19 23:38:27,735 INFO [Timer-Driven Process Thread-3] o.a.n.k.service.Kafka3ConnectionService Kafka3ConnectionService[id=a80b6d34-019d-1000-88e5-6120db5801a6] Kafka assigned the following Partitions to this consumer: [input-0, input-1, input-2]
+2026-04-19 23:38:27,751 INFO [Timer-Driven Process Thread-3] o.a.k.c.consumer.internals.ConsumerUtils Setting offset for partition input-0 to the committed offset FetchPosition{offset=760, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[rc1d-cp9025vnju8cno3k.mdb.yandexcloud.net:9091 (id: 3 rack: ru-central1-d isFenced: false)], epoch=0}}
+2026-04-19 23:38:27,753 INFO [Timer-Driven Process Thread-3] o.a.k.c.consumer.internals.ConsumerUtils Setting offset for partition input-1 to the committed offset FetchPosition{offset=799, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[rc1a-4ikju28p83gcc0u6.mdb.yandexcloud.net:9091 (id: 1 rack: ru-central1-a isFenced: false)], epoch=0}}
+2026-04-19 23:38:27,753 INFO [Timer-Driven Process Thread-3] o.a.k.c.consumer.internals.ConsumerUtils Setting offset for partition input-2 to the committed offset FetchPosition{offset=772, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[rc1b-0gnfcct8geiov9ei.mdb.yandexcloud.net:9091 (id: 2 rack: ru-central1-b isFenced: false)], epoch=0}}
+2026-04-19 23:38:43,804 INFO [Checkpoint FlowFile Repository] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 9 records in 0 milliseconds
+2026-04-19 23:38:50,814 INFO [Flow Service Tasks Thread-2] o.a.nifi.controller.StandardFlowService Saved flow controller org.apache.nifi.controller.FlowController@540ed68a // Another save pending = false
+2026-04-19 23:38:54,207 INFO [NiFi Web Server-31] o.a.n.c.s.StandardProcessScheduler Starting PublishKafka[id=a817179a-019d-1000-7c17-6c2b1f700f82]
+2026-04-19 23:38:54,208 INFO [NiFi Web Server-31] o.a.n.controller.StandardProcessorNode Desired State for PublishKafka[id=a817179a-019d-1000-7c17-6c2b1f700f82] now set to RUNNING
+2026-04-19 23:38:54,222 INFO [Timer-Driven Process Thread-2] o.a.n.c.s.TimerDrivenSchedulingAgent Scheduled PublishKafka[id=a817179a-019d-1000-7c17-6c2b1f700f82] to run with 1 threads
+2026-04-19 23:38:54,328 INFO [Flow Service Tasks Thread-1] o.a.nifi.controller.StandardFlowService Saved flow controller org.apache.nifi.controller.FlowController@540ed68a // Another save pending = false
+2026-04-19 23:39:00,504 INFO [Write-Ahead Local State Provider Maintenance] o.a.n.wali.SequentialAccessWriteAheadLog Checkpointed Write-Ahead Log with 3 Records and 0 Swap Files in 11 milliseconds (Stop-the-world time = 6 milliseconds), max Transaction ID 10
+2026-04-19 23:39:02,818 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Successfully deleted 0 files (0 bytes) from archive
+2026-04-19 23:39:02,818 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Archive cleanup completed for container default; will now allow writing to this container. Bytes used = 167.54 GB, bytes free = 28.27 GB, capacity = 195.8 GB
+2026-04-19 23:39:03,807 INFO [Checkpoint FlowFile Repository] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 9 records in 0 milliseconds
+2026-04-19 23:39:04,828 INFO [NiFi Web Server-31] o.a.n.c.s.StandardProcessScheduler Starting LogMessage[id=b3c0f0e5-25a9-372e-9793-16320ec273d7]
+2026-04-19 23:39:04,829 INFO [NiFi Web Server-31] o.a.n.controller.StandardProcessorNode Desired State for LogMessage[id=b3c0f0e5-25a9-372e-9793-16320ec273d7] now set to RUNNING
+2026-04-19 23:39:04,831 INFO [Timer-Driven Process Thread-9] o.a.n.c.s.TimerDrivenSchedulingAgent Scheduled LogMessage[id=b3c0f0e5-25a9-372e-9793-16320ec273d7] to run with 1 threads
+2026-04-19 23:39:04,862 INFO [Flow Service Tasks Thread-1] o.a.nifi.controller.StandardFlowService Saved flow controller org.apache.nifi.controller.FlowController@540ed68a // Another save pending = false
+2026-04-19 23:39:06,354 INFO [NiFi Web Server-31] o.a.n.c.s.StandardProcessScheduler Starting LogMessage[id=a811e248-019d-1000-caed-e00cea8806ae]
+2026-04-19 23:39:06,356 INFO [NiFi Web Server-31] o.a.n.controller.StandardProcessorNode Desired State for LogMessage[id=a811e248-019d-1000-caed-e00cea8806ae] now set to RUNNING
+2026-04-19 23:39:06,358 INFO [Timer-Driven Process Thread-10] o.a.n.c.s.TimerDrivenSchedulingAgent Scheduled LogMessage[id=a811e248-019d-1000-caed-e00cea8806ae] to run with 1 threads
+2026-04-19 23:39:06,362 INFO [Timer-Driven Process Thread-10] o.a.nifi.processors.standard.LogMessage LogMessage[id=a811e248-019d-1000-caed-e00cea8806ae] null
+2026-04-19 23:39:06,363 INFO [Timer-Driven Process Thread-10] o.a.nifi.processors.standard.LogMessage LogMessage[id=a811e248-019d-1000-caed-e00cea8806ae] null
+2026-04-19 23:39:06,364 INFO [Timer-Driven Process Thread-10] o.a.nifi.processors.standard.LogMessage LogMessage[id=a811e248-019d-1000-caed-e00cea8806ae] null
+2026-04-19 23:39:06,364 INFO [Timer-Driven Process Thread-10] o.a.nifi.processors.standard.LogMessage LogMessage[id=a811e248-019d-1000-caed-e00cea8806ae] null
+2026-04-19 23:39:06,364 INFO [Timer-Driven Process Thread-10] o.a.nifi.processors.standard.LogMessage LogMessage[id=a811e248-019d-1000-caed-e00cea8806ae] null
+2026-04-19 23:39:06,365 INFO [Timer-Driven Process Thread-10] o.a.nifi.processors.standard.LogMessage LogMessage[id=a811e248-019d-1000-caed-e00cea8806ae] null
+2026-04-19 23:39:06,365 INFO [Timer-Driven Process Thread-10] o.a.nifi.processors.standard.LogMessage LogMessage[id=a811e248-019d-1000-caed-e00cea8806ae] null
+2026-04-19 23:39:06,365 INFO [Timer-Driven Process Thread-10] o.a.nifi.processors.standard.LogMessage LogMessage[id=a811e248-019d-1000-caed-e00cea8806ae] null
+2026-04-19 23:39:06,366 INFO [Timer-Driven Process Thread-10] o.a.nifi.processors.standard.LogMessage LogMessage[id=a811e248-019d-1000-caed-e00cea8806ae] null
+2026-04-19 23:39:06,378 INFO [Flow Service Tasks Thread-1] o.a.nifi.controller.StandardFlowService Saved flow controller org.apache.nifi.controller.FlowController@540ed68a // Another save pending = false
+2026-04-19 23:39:20,288 INFO [NiFi Web Server-31] o.a.n.c.queue.AbstractFlowFileQueue Initiating drop of FlowFiles from FlowFileQueue[id=a812008b-019d-1000-8291-f8eb184988cc] on behalf of admin (request identifier=a81ce95f-019d-1000-af83-e73b21a344bf)
+2026-04-19 23:39:20,301 INFO [NiFi Web Server-31] o.a.n.c.queue.AbstractFlowFileQueue No FlowFiles to drop from FlowFileQueue[id=a812008b-019d-1000-8291-f8eb184988cc] for request a81ce95f-019d-1000-af83-e73b21a344bf because the queue is empty
+2026-04-19 23:39:23,822 INFO [Checkpoint FlowFile Repository] o.a.n.wali.SequentialAccessWriteAheadLog Checkpointed Write-Ahead Log with 0 Records and 0 Swap Files in 13 milliseconds (Stop-the-world time = 5 milliseconds), max Transaction ID 57
+2026-04-19 23:39:23,823 INFO [Checkpoint FlowFile Repository] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 14 milliseconds
+2026-04-19 23:39:39,237 INFO [Timer-Driven Process Thread-2] o.a.nifi.processors.standard.LogMessage LogMessage[id=a811e248-019d-1000-caed-e00cea8806ae] null
+2026-04-19 23:39:39,276 INFO [Timer-Driven Process Thread-6] o.a.kafka.common.config.AbstractConfig ProducerConfig values: 
+        acks = -1
+        batch.size = 16384
+        bootstrap.servers = [rc1a-4ikju28p83gcc0u6.mdb.yandexcloud.net:9091, rc1b-0gnfcct8geiov9ei.mdb.yandexcloud.net:9091, rc1d-cp9025vnju8cno3k.mdb.yandexcloud.net:9091]
+        buffer.memory = 33554432
+        client.dns.lookup = use_all_dns_ips
+        client.id = producer-3
+        compression.gzip.level = -1
+        compression.lz4.level = 9
+        compression.type = none
+        compression.zstd.level = 3
+        config.providers = []
+        connections.max.idle.ms = 540000
+        delivery.timeout.ms = 120000
+        enable.idempotence = true
+        enable.metrics.push = true
+        interceptor.classes = []
+        key.serializer = class org.apache.kafka.common.serialization.ByteArraySerializer
+        linger.ms = 5
+        max.block.ms = 5000
+        max.in.flight.requests.per.connection = 5
+        max.request.size = 1048576
+        metadata.max.age.ms = 300000
+        metadata.max.idle.ms = 300000
+        metadata.recovery.rebootstrap.trigger.ms = 300000
+        metadata.recovery.strategy = rebootstrap
+        metric.reporters = [org.apache.kafka.common.metrics.JmxReporter]
+        metrics.num.samples = 2
+        metrics.recording.level = INFO
+        metrics.sample.window.ms = 30000
+        partitioner.adaptive.partitioning.enable = true
+        partitioner.availability.timeout.ms = 0
+        partitioner.class = class org.apache.kafka.clients.producer.RoundRobinPartitioner
+        partitioner.ignore.keys = false
+        receive.buffer.bytes = 32768
+        reconnect.backoff.max.ms = 1000
+        reconnect.backoff.ms = 50
+        request.timeout.ms = 30000
+        retries = 2147483647
+        retry.backoff.max.ms = 1000
+        retry.backoff.ms = 100
+        sasl.client.callback.handler.class = null
+        sasl.jaas.config = [hidden]
+        sasl.kerberos.kinit.cmd = /usr/bin/kinit
+        sasl.kerberos.min.time.before.relogin = 60000
+        sasl.kerberos.service.name = null
+        sasl.kerberos.ticket.renew.jitter = 0.05
+        sasl.kerberos.ticket.renew.window.factor = 0.8
+        sasl.login.callback.handler.class = null
+        sasl.login.class = null
+        sasl.login.connect.timeout.ms = null
+        sasl.login.read.timeout.ms = null
+        sasl.login.refresh.buffer.seconds = 300
+        sasl.login.refresh.min.period.seconds = 60
+        sasl.login.refresh.window.factor = 0.8
+        sasl.login.refresh.window.jitter = 0.05
+        sasl.login.retry.backoff.max.ms = 10000
+        sasl.login.retry.backoff.ms = 100
+        sasl.mechanism = SCRAM-SHA-512
+        sasl.oauthbearer.assertion.algorithm = RS256
+        sasl.oauthbearer.assertion.claim.aud = null
+        sasl.oauthbearer.assertion.claim.exp.seconds = 300
+        sasl.oauthbearer.assertion.claim.iss = null
+        sasl.oauthbearer.assertion.claim.jti.include = false
+        sasl.oauthbearer.assertion.claim.nbf.seconds = 60
+        sasl.oauthbearer.assertion.claim.sub = null
+        sasl.oauthbearer.assertion.file = null
+        sasl.oauthbearer.assertion.private.key.file = null
+        sasl.oauthbearer.assertion.private.key.passphrase = null
+        sasl.oauthbearer.assertion.template.file = null
+        sasl.oauthbearer.client.credentials.client.id = null
+        sasl.oauthbearer.client.credentials.client.secret = null
+        sasl.oauthbearer.clock.skew.seconds = 30
+        sasl.oauthbearer.expected.audience = []
+        sasl.oauthbearer.expected.issuer = null
+        sasl.oauthbearer.header.urlencode = false
+        sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+        sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+        sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+        sasl.oauthbearer.jwks.endpoint.url = null
+        sasl.oauthbearer.jwt.retriever.class = class org.apache.kafka.common.security.oauthbearer.DefaultJwtRetriever
+        sasl.oauthbearer.jwt.validator.class = class org.apache.kafka.common.security.oauthbearer.DefaultJwtValidator
+        sasl.oauthbearer.scope = null
+        sasl.oauthbearer.scope.claim.name = scope
+        sasl.oauthbearer.sub.claim.name = sub
+        sasl.oauthbearer.token.endpoint.url = null
+        security.protocol = SASL_SSL
+        security.providers = null
+        send.buffer.bytes = 131072
+        socket.connection.setup.timeout.max.ms = 30000
+        socket.connection.setup.timeout.ms = 10000
+        ssl.cipher.suites = []
+        ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+        ssl.endpoint.identification.algorithm = https
+        ssl.engine.factory.class = null
+        ssl.key.password = null
+        ssl.keymanager.algorithm = SunX509
+        ssl.keystore.certificate.chain = null
+        ssl.keystore.key = null
+        ssl.keystore.location = null
+        ssl.keystore.password = null
+        ssl.keystore.type = JKS
+        ssl.protocol = TLSv1.3
+        ssl.provider = null
+        ssl.secure.random.implementation = null
+        ssl.trustmanager.algorithm = PKIX
+        ssl.truststore.certificates = null
+        ssl.truststore.location = /opt/nifi/certs/truststore.jks
+        ssl.truststore.password = [hidden]
+        ssl.truststore.type = JKS
+        transaction.timeout.ms = 60000
+        transaction.two.phase.commit.enable = false
+        transactional.id = null
+        value.serializer = class org.apache.kafka.common.serialization.ByteArraySerializer
+
+2026-04-19 23:39:39,277 INFO [Timer-Driven Process Thread-6] o.a.k.c.t.i.KafkaMetricsCollector initializing Kafka metrics collector
+2026-04-19 23:39:39,278 INFO [Timer-Driven Process Thread-6] o.a.kafka.clients.producer.KafkaProducer [Producer clientId=producer-3] Instantiated an idempotent producer.
+2026-04-19 23:39:39,292 INFO [Timer-Driven Process Thread-6] o.a.kafka.common.config.AbstractConfig These configurations '[default.api.timeout.ms]' were supplied but are not used yet.
+2026-04-19 23:39:39,292 INFO [Timer-Driven Process Thread-6] o.a.kafka.common.utils.AppInfoParser Kafka version: 4.2.0
+2026-04-19 23:39:39,292 INFO [Timer-Driven Process Thread-6] o.a.kafka.common.utils.AppInfoParser Kafka commitId: a18251bae0b825c6
+2026-04-19 23:39:39,292 INFO [Timer-Driven Process Thread-6] o.a.kafka.common.utils.AppInfoParser Kafka startTimeMs: 1776641979292
+2026-04-19 23:39:39,406 INFO [kafka-producer-network-thread | producer-3] org.apache.kafka.clients.Metadata [Producer clientId=producer-3] Cluster ID: DFbj1-D6RZGfNl1X_MLizA
+2026-04-19 23:39:39,633 INFO [kafka-producer-network-thread | producer-3] o.a.k.c.p.internals.TransactionManager [Producer clientId=producer-3] ProducerId set to 1 with epoch 0
+2026-04-19 23:39:39,831 INFO [Timer-Driven Process Thread-9] o.a.nifi.processors.standard.LogMessage LogMessage[id=b3c0f0e5-25a9-372e-9793-16320ec273d7] null
+2026-04-19 23:39:43,836 INFO [Checkpoint FlowFile Repository] o.a.n.wali.SequentialAccessWriteAheadLog Checkpointed Write-Ahead Log with 0 Records and 0 Swap Files in 12 milliseconds (Stop-the-world time = 5 milliseconds), max Transaction ID 61
+2026-04-19 23:39:43,837 INFO [Checkpoint FlowFile Repository] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 13 milliseconds
+2026-04-19 23:39:44,231 INFO [Timer-Driven Process Thread-5] o.a.nifi.processors.standard.LogMessage LogMessage[id=a811e248-019d-1000-caed-e00cea8806ae] null
+2026-04-19 23:39:44,274 INFO [Timer-Driven Process Thread-10] o.a.nifi.processors.standard.LogMessage LogMessage[id=b3c0f0e5-25a9-372e-9793-16320ec273d7] null
+2026-04-19 23:39:49,127 INFO [Timer-Driven Process Thread-2] o.a.nifi.processors.standard.LogMessage LogMessage[id=a811e248-019d-1000-caed-e00cea8806ae] null
+2026-04-19 23:39:49,294 INFO [Timer-Driven Process Thread-6] o.a.nifi.processors.standard.LogMessage LogMessage[id=b3c0f0e5-25a9-372e-9793-16320ec273d7] null
+2026-04-19 23:39:54,166 INFO [Timer-Driven Process Thread-3] o.a.nifi.processors.standard.LogMessage LogMessage[id=a811e248-019d-1000-caed-e00cea8806ae] null
+2026-04-19 23:39:54,211 INFO [Timer-Driven Process Thread-9] o.a.nifi.processors.standard.LogMessage LogMessage[id=b3c0f0e5-25a9-372e-9793-16320ec273d7] null
+2026-04-19 23:39:59,089 INFO [Timer-Driven Process Thread-5] o.a.nifi.processors.standard.LogMessage LogMessage[id=a811e248-019d-1000-caed-e00cea8806ae] null
+2026-04-19 23:39:59,121 INFO [Timer-Driven Process Thread-9] o.a.nifi.processors.standard.LogMessage LogMessage[id=b3c0f0e5-25a9-372e-9793-16320ec273d7] null
+2026-04-19 23:40:02,900 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Successfully deleted 0 files (0 bytes) from archive
+2026-04-19 23:40:02,901 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Archive cleanup completed for container default; will now allow writing to this container. Bytes used = 167.54 GB, bytes free = 28.27 GB, capacity = 195.8 GB
+2026-04-19 23:40:03,843 INFO [Checkpoint FlowFile Repository] o.a.n.wali.SequentialAccessWriteAheadLog Checkpointed Write-Ahead Log with 0 Records and 0 Swap Files in 5 milliseconds (Stop-the-world time = 2 milliseconds), max Transaction ID 77
+2026-04-19 23:40:03,843 INFO [Checkpoint FlowFile Repository] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 6 milliseconds
+2026-04-19 23:40:04,109 INFO [Timer-Driven Process Thread-5] o.a.nifi.processors.standard.LogMessage LogMessage[id=a811e248-019d-1000-caed-e00cea8806ae] null
+2026-04-19 23:40:04,140 INFO [Timer-Driven Process Thread-7] o.a.nifi.processors.standard.LogMessage LogMessage[id=b3c0f0e5-25a9-372e-9793-16320ec273d7] null
+2026-04-19 23:40:09,069 INFO [Timer-Driven Process Thread-3] o.a.nifi.processors.standard.LogMessage LogMessage[id=a811e248-019d-1000-caed-e00cea8806ae] null
+2026-04-19 23:40:09,101 INFO [Timer-Driven Process Thread-3] o.a.nifi.processors.standard.LogMessage LogMessage[id=b3c0f0e5-25a9-372e-9793-16320ec273d7] null
+2026-04-19 23:40:14,086 INFO [Timer-Driven Process Thread-6] o.a.nifi.processors.standard.LogMessage LogMessage[id=a811e248-019d-1000-caed-e00cea8806ae] null
+2026-04-19 23:40:14,115 INFO [Timer-Driven Process Thread-7] o.a.nifi.processors.standard.LogMessage LogMessage[id=b3c0f0e5-25a9-372e-9793-16320ec273d7] null
+2026-04-19 23:40:19,088 INFO [Timer-Driven Process Thread-6] o.a.nifi.processors.standard.LogMessage LogMessage[id=a811e248-019d-1000-caed-e00cea8806ae] null
+2026-04-19 23:40:19,118 INFO [Timer-Driven Process Thread-2] o.a.nifi.processors.standard.LogMessage LogMessage[id=b3c0f0e5-25a9-372e-9793-16320ec273d7] null
+2026-04-19 23:40:23,858 INFO [Checkpoint FlowFile Repository] o.a.n.wali.SequentialAccessWriteAheadLog Checkpointed Write-Ahead Log with 0 Records and 0 Swap Files in 13 milliseconds (Stop-the-world time = 5 milliseconds), max Transaction ID 93
+2026-04-19 23:40:23,859 INFO [Checkpoint FlowFile Repository] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 14 milliseconds
+2026-04-19 23:40:24,094 INFO [Timer-Driven Process Thread-8] o.a.nifi.processors.standard.LogMessage LogMessage[id=a811e248-019d-1000-caed-e00cea8806ae] null
+2026-04-19 23:40:24,138 INFO [Timer-Driven Process Thread-7] o.a.nifi.processors.standard.LogMessage LogMessage[id=b3c0f0e5-25a9-372e-9793-16320ec273d7] null
+2026-04-19 23:40:29,102 INFO [Timer-Driven Process Thread-7] o.a.nifi.processors.standard.LogMessage LogMessage[id=a811e248-019d-1000-caed-e00cea8806ae] null
+2026-04-19 23:40:29,135 INFO [Timer-Driven Process Thread-2] o.a.nifi.processors.standard.LogMessage LogMessage[id=b3c0f0e5-25a9-372e-9793-16320ec273d7] null
+2026-04-19 23:40:34,115 INFO [Timer-Driven Process Thread-3] o.a.nifi.processors.standard.LogMessage LogMessage[id=a811e248-019d-1000-caed-e00cea8806ae] null
+2026-04-19 23:40:34,147 INFO [Timer-Driven Process Thread-10] o.a.nifi.processors.standard.LogMessage LogMessage[id=b3c0f0e5-25a9-372e-9793-16320ec273d7] null
+2026-04-19 23:40:39,118 INFO [Timer-Driven Process Thread-9] o.a.nifi.processors.standard.LogMessage LogMessage[id=a811e248-019d-1000-caed-e00cea8806ae] null
+2026-04-19 23:40:39,161 INFO [Timer-Driven Process Thread-1] o.a.nifi.processors.standard.LogMessage LogMessage[id=b3c0f0e5-25a9-372e-9793-16320ec273d7] null
+2026-04-19 23:40:43,873 INFO [Checkpoint FlowFile Repository] o.a.n.wali.SequentialAccessWriteAheadLog Checkpointed Write-Ahead Log with 0 Records and 0 Swap Files in 11 milliseconds (Stop-the-world time = 7 milliseconds), max Transaction ID 109
+2026-04-19 23:40:43,875 INFO [Checkpoint FlowFile Repository] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 13 milliseconds
+2026-04-19 23:40:44,139 INFO [Timer-Driven Process Thread-4] o.a.nifi.processors.standard.LogMessage LogMessage[id=a811e248-019d-1000-caed-e00cea8806ae] null
+2026-04-19 23:40:44,168 INFO [Timer-Driven Process Thread-7] o.a.nifi.processors.standard.LogMessage LogMessage[id=b3c0f0e5-25a9-372e-9793-16320ec273d7] null
+2026-04-19 23:40:49,139 INFO [Timer-Driven Process Thread-7] o.a.nifi.processors.standard.LogMessage LogMessage[id=a811e248-019d-1000-caed-e00cea8806ae] null
+2026-04-19 23:40:49,170 INFO [Timer-Driven Process Thread-9] o.a.nifi.processors.standard.LogMessage LogMessage[id=b3c0f0e5-25a9-372e-9793-16320ec273d7] null
+2026-04-19 23:40:54,149 INFO [Timer-Driven Process Thread-2] o.a.nifi.processors.standard.LogMessage LogMessage[id=a811e248-019d-1000-caed-e00cea8806ae] null
+2026-04-19 23:40:54,181 INFO [Timer-Driven Process Thread-1] o.a.nifi.processors.standard.LogMessage LogMessage[id=b3c0f0e5-25a9-372e-9793-16320ec273d7] null
+2026-04-19 23:40:59,067 INFO [Timer-Driven Process Thread-8] o.a.nifi.processors.standard.LogMessage LogMessage[id=a811e248-019d-1000-caed-e00cea8806ae] null
+2026-04-19 23:40:59,103 INFO [Timer-Driven Process Thread-7] o.a.nifi.processors.standard.LogMessage LogMessage[id=b3c0f0e5-25a9-372e-9793-16320ec273d7] null
+2026-04-19 23:41:02,967 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Successfully deleted 0 files (0 bytes) from archive
+2026-04-19 23:41:02,968 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Archive cleanup completed for container default; will now allow writing to this container. Bytes used = 167.54 GB, bytes free = 28.27 GB, capacity = 195.8 GB
+2026-04-19 23:41:03,887 INFO [Checkpoint FlowFile Repository] o.a.n.wali.SequentialAccessWriteAheadLog Checkpointed Write-Ahead Log with 0 Records and 0 Swap Files in 11 milliseconds (Stop-the-world time = 4 milliseconds), max Transaction ID 125
+2026-04-19 23:41:03,887 INFO [Checkpoint FlowFile Repository] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 11 milliseconds
+2026-04-19 23:41:04,088 INFO [Timer-Driven Process Thread-7] o.a.nifi.processors.standard.LogMessage LogMessage[id=a811e248-019d-1000-caed-e00cea8806ae] null
+2026-04-19 23:41:04,120 INFO [Timer-Driven Process Thread-8] o.a.nifi.processors.standard.LogMessage LogMessage[id=b3c0f0e5-25a9-372e-9793-16320ec273d7] null
+2026-04-19 23:41:09,116 INFO [Timer-Driven Process Thread-2] o.a.nifi.processors.standard.LogMessage LogMessage[id=a811e248-019d-1000-caed-e00cea8806ae] null
+2026-04-19 23:41:09,169 INFO [Timer-Driven Process Thread-3] o.a.nifi.processors.standard.LogMessage LogMessage[id=b3c0f0e5-25a9-372e-9793-16320ec273d7] null
+2026-04-19 23:41:14,139 INFO [Timer-Driven Process Thread-1] o.a.nifi.processors.standard.LogMessage LogMessage[id=a811e248-019d-1000-caed-e00cea8806ae] null
+2026-04-19 23:41:14,170 INFO [Timer-Driven Process Thread-7] o.a.nifi.processors.standard.LogMessage LogMessage[id=b3c0f0e5-25a9-372e-9793-16320ec273d7] null
+2026-04-19 23:41:19,147 INFO [Timer-Driven Process Thread-3] o.a.nifi.processors.standard.LogMessage LogMessage[id=a811e248-019d-1000-caed-e00cea8806ae] null
+2026-04-19 23:41:19,172 INFO [Timer-Driven Process Thread-4] o.a.nifi.processors.standard.LogMessage LogMessage[id=b3c0f0e5-25a9-372e-9793-16320ec273d7] null
+2026-04-19 23:41:23,905 INFO [Checkpoint FlowFile Repository] o.a.n.wali.SequentialAccessWriteAheadLog Checkpointed Write-Ahead Log with 0 Records and 0 Swap Files in 15 milliseconds (Stop-the-world time = 11 milliseconds), max Transaction ID 141
+2026-04-19 23:41:23,906 INFO [Checkpoint FlowFile Repository] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 16 milliseconds
+2026-04-19 23:41:24,167 INFO [Timer-Driven Process Thread-3] o.a.nifi.processors.standard.LogMessage LogMessage[id=a811e248-019d-1000-caed-e00cea8806ae] null
+2026-04-19 23:41:24,208 INFO [Timer-Driven Process Thread-2] o.a.nifi.processors.standard.LogMessage LogMessage[id=b3c0f0e5-25a9-372e-9793-16320ec273d7] null
+2026-04-19 23:41:29,086 INFO [Timer-Driven Process Thread-2] o.a.nifi.processors.standard.LogMessage LogMessage[id=a811e248-019d-1000-caed-e00cea8806ae] null
+2026-04-19 23:41:29,116 INFO [Timer-Driven Process Thread-5] o.a.nifi.processors.standard.LogMessage LogMessage[id=b3c0f0e5-25a9-372e-9793-16320ec273d7] null
+2026-04-19 23:41:34,106 INFO [Timer-Driven Process Thread-2] o.a.nifi.processors.standard.LogMessage LogMessage[id=a811e248-019d-1000-caed-e00cea8806ae] null
+2026-04-19 23:41:34,146 INFO [Timer-Driven Process Thread-10] o.a.nifi.processors.standard.LogMessage LogMessage[id=b3c0f0e5-25a9-372e-9793-16320ec273d7] null
+2026-04-19 23:41:39,121 INFO [Timer-Driven Process Thread-10] o.a.nifi.processors.standard.LogMessage LogMessage[id=a811e248-019d-1000-caed-e00cea8806ae] null
+2026-04-19 23:41:39,154 INFO [Timer-Driven Process Thread-7] o.a.nifi.processors.standard.LogMessage LogMessage[id=b3c0f0e5-25a9-372e-9793-16320ec273d7] null
+2026-04-19 23:41:43,926 INFO [Checkpoint FlowFile Repository] o.a.n.wali.SequentialAccessWriteAheadLog Checkpointed Write-Ahead Log with 0 Records and 0 Swap Files in 18 milliseconds (Stop-the-world time = 11 milliseconds), max Transaction ID 157
+2026-04-19 23:41:43,927 INFO [Checkpoint FlowFile Repository] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 19 milliseconds
+2026-04-19 23:41:44,125 INFO [Timer-Driven Process Thread-1] o.a.nifi.processors.standard.LogMessage LogMessage[id=a811e248-019d-1000-caed-e00cea8806ae] null
+2026-04-19 23:41:44,156 INFO [Timer-Driven Process Thread-7] o.a.nifi.processors.standard.LogMessage LogMessage[id=b3c0f0e5-25a9-372e-9793-16320ec273d7] null
+2026-04-19 23:41:49,116 INFO [Timer-Driven Process Thread-9] o.a.nifi.processors.standard.LogMessage LogMessage[id=a811e248-019d-1000-caed-e00cea8806ae] null
+2026-04-19 23:41:49,147 INFO [Timer-Driven Process Thread-6] o.a.nifi.processors.standard.LogMessage LogMessage[id=b3c0f0e5-25a9-372e-9793-16320ec273d7] null
+2026-04-19 23:41:54,114 INFO [Timer-Driven Process Thread-3] o.a.nifi.processors.standard.LogMessage LogMessage[id=a811e248-019d-1000-caed-e00cea8806ae] null
+2026-04-19 23:41:54,145 INFO [Timer-Driven Process Thread-9] o.a.nifi.processors.standard.LogMessage LogMessage[id=b3c0f0e5-25a9-372e-9793-16320ec273d7] null
+2026-04-19 23:41:59,153 INFO [Timer-Driven Process Thread-4] o.a.nifi.processors.standard.LogMessage LogMessage[id=a811e248-019d-1000-caed-e00cea8806ae] null
+2026-04-19 23:41:59,184 INFO [Timer-Driven Process Thread-3] o.a.nifi.processors.standard.LogMessage LogMessage[id=b3c0f0e5-25a9-372e-9793-16320ec273d7] null
+2026-04-19 23:42:03,030 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Successfully deleted 0 files (0 bytes) from archive
+2026-04-19 23:42:03,030 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Archive cleanup completed for container default; will now allow writing to this container. Bytes used = 167.54 GB, bytes free = 28.27 GB, capacity = 195.8 GB
+2026-04-19 23:42:03,940 INFO [Checkpoint FlowFile Repository] o.a.n.wali.SequentialAccessWriteAheadLog Checkpointed Write-Ahead Log with 0 Records and 0 Swap Files in 12 milliseconds (Stop-the-world time = 7 milliseconds), max Transaction ID 173
+2026-04-19 23:42:03,940 INFO [Checkpoint FlowFile Repository] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 12 milliseconds
+2026-04-19 23:42:04,085 INFO [Timer-Driven Process Thread-4] o.a.nifi.processors.standard.LogMessage LogMessage[id=a811e248-019d-1000-caed-e00cea8806ae] null
+2026-04-19 23:42:04,117 INFO [Timer-Driven Process Thread-3] o.a.nifi.processors.standard.LogMessage LogMessage[id=b3c0f0e5-25a9-372e-9793-16320ec273d7] null
+2026-04-19 23:42:09,125 INFO [Timer-Driven Process Thread-8] o.a.nifi.processors.standard.LogMessage LogMessage[id=a811e248-019d-1000-caed-e00cea8806ae] null
+2026-04-19 23:42:09,167 INFO [Timer-Driven Process Thread-7] o.a.nifi.processors.standard.LogMessage LogMessage[id=b3c0f0e5-25a9-372e-9793-16320ec273d7] null
+2026-04-19 23:42:14,144 INFO [Timer-Driven Process Thread-8] o.a.nifi.processors.standard.LogMessage LogMessage[id=a811e248-019d-1000-caed-e00cea8806ae] null
+2026-04-19 23:42:14,193 INFO [Timer-Driven Process Thread-2] o.a.nifi.processors.standard.LogMessage LogMessage[id=b3c0f0e5-25a9-372e-9793-16320ec273d7] null

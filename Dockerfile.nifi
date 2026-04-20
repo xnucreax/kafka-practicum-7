@@ -1,0 +1,19 @@
+FROM apache/nifi:2.9.0
+
+USER root
+
+COPY YandexInternalRootCA.crt /tmp/YandexInternalRootCA.crt
+
+ARG TRUSTSTORE_PASSWORD
+
+RUN mkdir -p /opt/nifi/certs && \
+    keytool -importcert \
+        -noprompt \
+        -alias yandex-internal-root-ca \
+        -file /tmp/YandexInternalRootCA.crt \
+        -keystore /opt/nifi/certs/truststore.jks \
+        -storepass changeit && \
+    rm /tmp/YandexInternalRootCA.crt && \
+    chown -R nifi:nifi /opt/nifi/certs
+
+USER nifi

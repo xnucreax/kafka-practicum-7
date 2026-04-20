@@ -79,6 +79,7 @@ func getEnv(key string) string {
 	return v
 }
 
+// Здесь в прошлом модуле мне ответили, что такая передача Params - антипаттерн. Так и не понял, почему (регулярно использую такое конфигурирование
 func runProducer(ctx context.Context, params AppParams, client schemaregistry.Client) error {
 	producer, err := kafka.NewProducer(&kafka.ConfigMap{
 		"bootstrap.servers": params.BootstrapServers,
@@ -87,7 +88,6 @@ func runProducer(ctx context.Context, params AppParams, client schemaregistry.Cl
 		"sasl.username":     params.Username,
 		"sasl.password":     params.Password,
 		"ssl.ca.location":   params.SSLCaLocation,
-		"log_level":         0,
 	})
 	if err != nil {
 		return fmt.Errorf("failed to create producer: %w", err)
@@ -103,7 +103,7 @@ func runProducer(ctx context.Context, params AppParams, client schemaregistry.Cl
 		return fmt.Errorf("failed to create json serializer: %w", err)
 	}
 
-	ticker := time.NewTicker(2 * time.Second)
+	ticker := time.NewTicker(5 * time.Second)
 	defer ticker.Stop()
 
 	for {
@@ -150,6 +150,7 @@ func runProducer(ctx context.Context, params AppParams, client schemaregistry.Cl
 	}
 }
 
+// Здесь в прошлом модуле мне ответили, что такая передача Params - антипаттерн. Так и не понял, почему (регулярно использую такое конфигурирование)
 func runConsumer(ctx context.Context, params AppParams, client schemaregistry.Client) error {
 	consumer, err := kafka.NewConsumer(&kafka.ConfigMap{
 		"bootstrap.servers":  params.BootstrapServers,

@@ -1,6 +1,6 @@
 YANDEX_CA_CERTIFICATE="/usr/local/share/ca-certificates/Yandex/YandexInternalRootCA.crt"
 SCHEMA_REGISTRY_URL="https://rc1a-4ikju28p83gcc0u6.mdb.yandexcloud.net:443"
-USERNAME="<some-sername>"
+USERNAME="<some-username>"
 PASSWORD="<some-password>"
 INPUT_SCHEMA_NAME=input-value
 OUTPUT_SCHEMA_NAME=output-value
